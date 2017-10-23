@@ -14,7 +14,7 @@ Welcome to the Zombi-Escape wiki!
     + **setTrackedPlayer** _(GameObject player):[void]_  Set the trackedPlayer.   
         - player : _[GameObject]_  player's gameobject to be tracked by the camera.  
         - _return_ : _[void]_
-### MultiCamera:
+### MultiCameraManager:
 * Description:  
     Controls the generation of cameras depending on the numbers of players.
 * Attributes:  
