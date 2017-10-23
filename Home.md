@@ -4,6 +4,7 @@ Welcome to the Zombi-Escape wiki!
 ----
 # Documentation
 ## Prefabs
+### - _Cameras_
 ### CameraTracking:
 * Description:  
     A specialized camera that follows the target player.
